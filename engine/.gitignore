@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+config.yaml
+data/*.csv
+!data/btc_daily.csv
+.env
